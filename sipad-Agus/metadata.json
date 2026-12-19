@@ -1,0 +1,6 @@
+{
+  "name": "SIPAD-Anggaran — Sistem Informasi Pengelolaan & Analisis Anggaran Daerah",
+  "description": "Aplikasi pengelolaan, pengelompokan, analisis, dan rekapitulasi anggaran belanja pemerintah daerah berbasis data Excel 22 kolom dengan database PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
